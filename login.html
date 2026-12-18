@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            School<span>Management</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="login.html" class="login-btn active">Login</a>
+    </header>
+
+    <section class="page-banner">
+        <h1>Welcome Back</h1>
+        <p>Choose your account type to access the school portal.</p>
+    </section>
+
+    <section class="login-section">
+
+        <div class="login-container">
+
+            <div class="login-heading">
+                <h2>Account Login</h2>
+                <p>Please enter your account information.</p>
+            </div>
+
+            <form action="#" method="post">
+
+                <label for="role">Select Account Type</label>
+
+                <select id="role" name="role" required>
+                    <option value="">Choose your role</option>
+                    <option value="admin">Administrator</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="student">Student</option>
+                </select>
+
+                <label for="username">Username or Email</label>
+
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+
+                <label for="password">Password</label>
+
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+                <div class="login-options">
+                    <label class="remember-label">
+                        <input type="checkbox" name="remember">
+                        Remember Me
+                    </label>
+                </div>
+
+                <button type="submit" class="login-submit">
+                    Login to Account
+                </button>
+
+            </form>
+
+            <p class="login-note">
+                Access is available for authorized school users only.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <h2>School Management System</h2>
+        <p>Better Education. Smarter Management. Brighter Future.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="features.html">Features</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="copyright">
+            © 2026 School Management System. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+
+</html>
